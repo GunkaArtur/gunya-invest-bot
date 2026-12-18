@@ -16,6 +16,7 @@ export const STOCK_SYMBOLS = [
   "GOOGL",
   "TSLA",
   "SPCX",
+  "ANT",
   "META",
   "VOO",
 ] as const;

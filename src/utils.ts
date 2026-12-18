@@ -83,6 +83,8 @@ export function getIcon(symbol: string): string {
       return "🚗";
     case "SPCX":
       return "🚀";
+    case "ANT":
+      return "🟠";
     case "META":
       return "🖼";
     case "VOO":
